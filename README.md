@@ -1,4 +1,4 @@
-## Hi there 👋
+![DoggyCare Profile Banner](DoggyCare_Profile_Banner.png)
 
 <!--
 **saubhagya22/saubhagya22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
